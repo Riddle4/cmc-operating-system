@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: cmc-ai-operating-system
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CMC_OS_PASSWORD
+        sync: false
+      - key: CMC_SESSION_SECRET
+        generateValue: true
+      - key: ECHO_URL
+        value: https://agents-ia-dashboard.onrender.com
+      - key: SPECTRA_URL
+        value: https://agents-ia-dashboard.onrender.com
+      - key: NOVA_URL
+        value: https://nova-social-planner.onrender.com/dashboard
